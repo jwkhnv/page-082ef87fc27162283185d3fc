@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.liangzikong.cn/sitemap.xml
